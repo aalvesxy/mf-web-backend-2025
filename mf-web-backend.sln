@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mf-web-backend", "mf-web-backend\mf-web-backend.csproj", "{D34BBA37-26A4-479B-805D-87DBB0ADA15B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D34BBA37-26A4-479B-805D-87DBB0ADA15B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D34BBA37-26A4-479B-805D-87DBB0ADA15B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D34BBA37-26A4-479B-805D-87DBB0ADA15B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D34BBA37-26A4-479B-805D-87DBB0ADA15B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C9C46C8D-84BB-4286-B6A4-D66AD58DDE6B}
+	EndGlobalSection
+EndGlobal
